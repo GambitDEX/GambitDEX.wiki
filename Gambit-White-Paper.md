@@ -241,7 +241,7 @@ Established his own fund management team in 2011, responsible for overseeing all
 Proficient in GPU computing, networking, machine learning, and blockchain applications. Has strong technical skills and practical experience in DEFI mining, supervision, and innovative technology applications. Previously held senior positions such as CTO, Project Manager, and IT Director at top global IT companies. Currently responsible for blockchain software design and development.
 
 # Partners
-![]("C:\Users\Aaron\Desktop\gbt partner.png")
+![](https://s2.wzznft.com/i/2023/09/08/nwl4xm.png)
 # Economic Model
 ## 7.1 Platform Value Token GBT (Gambit Token)
 
